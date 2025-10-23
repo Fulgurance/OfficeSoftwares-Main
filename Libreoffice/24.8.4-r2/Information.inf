@@ -1,0 +1,263 @@
+PORT
+    OfficeSoftwares-Main
+NAME
+    Libreoffice
+VERSION
+    24.8.4-r2
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Free and powerful office suite
+WEBSITE
+    https://www.libreoffice.org/
+DEPENDENCIES
+        @BaseLibraries-Main:Archive-Zip>=1.68.0
+        @BaseLibraries-Main:Libcdr>=0.1.8
+        @Archivers-Main:Unzip>=6.0.0
+        @NetworkingSoftwares-Main:Wget>=1.21.4
+        @Utilities-Main:Which>=2.21.0
+        @Archivers-Main:Zip>=3.0.0
+        @BaseLibraries-Main:Clucene-Core>=2.3.3-r.4
+        @NetworkingLibraries-Main:Curl>=8.2.1
+        @GraphicsLibraries-Main:Libepoxy>=1.5.10
+        @GraphicsLibraries-Main:Glm>=0.9.9-r.8
+        @SecurityLibraries-Main:Gpgme>=1.21.0
+        @GraphicsLibraries-Main:Graphite2>=1.3.14
+        @GraphicsLibraries-Main:Harfbuzz>=8.1.1(Graphite2)
+        @BaseLibraries-Main:Icu>=73.2.0
+        @BaseLibraries-Main:LibatomicOps>=7.8.0
+        @GraphicsLibraries-Main:Libtiff>=4.5.1
+        @NetworkingLibraries-Main:Libwebp>=1.3.1
+        @BaseLibraries-Main:Libxml2>=2.10.4
+        @SecurityLibraries-Main:Nss>=3.92.0
+        @BaseLibraries-Main:Openldap>=2.6.6
+        @GraphicsLibraries-Main:Poppler>=23.8.0
+        @DatabaseLibraries-Main:Postgresql>=15.4.0
+        @BaseLibraries-Main:Redland>=1.0.17
+        @DatabaseLibraries-Main:UnixOdbc>=2.3.12
+        @ProgrammingTools-Main:Setuptools>=75.3.0
+        @BaseLibraries-Main:Libfreehand>=0.1.2
+        @BaseLibraries-Main:Libzmf>=0.0.2
+        @BaseLibraries-Main:Libmspub>=0.1.4
+KERNELDEPENDENCIES
+OPTIONS
+    name: Apache-Ant
+    description: Enable apache-ant support
+    active: false
+    dependencies:
+        @ProgrammingTools-Main:Apache-Ant>=1.10.14
+    kernelDependencies:
+
+    name: Boost
+    description: Enable boost support
+    active: false
+    dependencies:
+        @BaseLibraries-Main:Boost>=1.83.0
+    kernelDependencies:
+
+    name: Cups
+    description: Enable cups support
+    active: false
+    dependencies:
+        @Utilities-Main:Cups>=2.4.6
+    kernelDependencies:
+
+    name: Dbus-Glib
+    description: Enable dbus-glib support
+    active: false
+    dependencies:
+        @BaseLibraries-Main:Dbus-Glib>=0.112.0
+    kernelDependencies:
+
+    name: Libjpeg-Turbo
+    description: Enable libjpeg-turbo support
+    active: false
+    dependencies:
+        @GraphicsLibraries-Main:Libjpeg-Turbo>=3.0.0
+    kernelDependencies:
+
+    name: Llvm
+    description: Enable llvm support
+    active: false
+    dependencies:
+        @ProgrammingLanguages-Main:Llvm>=16.0.5
+    kernelDependencies:
+
+    name: Glu
+    description: Enable glu support
+    active: false
+    dependencies:
+        @GraphicsLibraries-Main:Glu>=9.0.3
+    kernelDependencies:
+
+    name: Gstreamer
+    description: Enable gstreamer support
+    active: false
+    dependencies:
+        @MultimediaLibraries-Main:Gstreamer>=1.26.1(Base)
+    kernelDependencies:
+
+    name: Gtk
+    description: Enable gtk+ support
+    active: false
+    dependencies:
+        @GraphicsLibraries-Main:Gtk>=3.24.38
+    kernelDependencies:
+
+    name: Lcms2
+    description: Enable lcms2 support
+    active: false
+    dependencies:
+        @Utilities-Main:Lcms2>=2.14.0
+    kernelDependencies:
+
+    name: Librsvg
+    description: Enable librsvg support
+    active: false
+    dependencies:
+        @GraphicsLibraries-Main:Librsvg>=2.56.3
+    kernelDependencies:
+
+    name: Libxslt
+    description: Enable libxslt support
+    active: false
+    dependencies:
+        @BaseLibraries-Main:Libxslt>=1.1.38
+    kernelDependencies:
+
+    name: Lxml
+    description: Enable lxml support
+    active: false
+    dependencies:
+        @BaseLibraries-Main:Lxml>=4.9.3
+    kernelDependencies:
+
+    name: Mesa
+    description: Enable mesa support
+    active: false
+    dependencies:
+        @GraphicsLibraries-Main:Mesa>=23.1.6
+    kernelDependencies:
+
+    name: Avahi
+    description: Enable avahi support
+    active: false
+    dependencies:
+        @NetworkingSoftwares-Main:Avahi>=0.8.0
+    kernelDependencies:
+
+    name: Bluez
+    description: Enable bluez support
+    active: false
+    dependencies:
+        @Utilities-Main:Bluez>=5.68.0
+    kernelDependencies:
+
+    name: Dconf
+    description: Enable dconf support
+    active: false
+    dependencies:
+        @Utilities-Main:Dconf>=0.40.0
+    kernelDependencies:
+
+    name: Desktop-File-Utils
+    description: Enable desktop-file-utils support
+    active: false
+    dependencies:
+        @Utilities-Main:Desktop-File-Utils>=0.26.0
+    kernelDependencies:
+
+    name: Doxygen
+    description: Enable doxygen support
+    active: false
+    dependencies:
+        @Utilities-Main:Doxygen>=1.9.7
+    kernelDependencies:
+
+    name: Evolution-Data-Server
+    description: Enable evolution-data-server support
+    active: false
+    dependencies:
+        @DatabaseLibraries-Main:Evolution-Data-Server>=3.48.4
+    kernelDependencies:
+
+    name: Gdb
+    description: Enable gdb support
+    active: false
+    dependencies:
+        @ProgrammingTools-Main:Gdb>=13.2.0
+    kernelDependencies:
+
+    name: Gnutls
+    description: Enable gnutls support
+    active: false
+    dependencies:
+        @SecurityLibraries-Main:Gnutls>=3.8.1
+    kernelDependencies:
+
+    name: Libpaper
+    description: Enable libpaper support
+    active: false
+    dependencies:
+        @BaseLibraries-Main:Libpaper>=2.1.1
+    kernelDependencies:
+
+    name: Mariadb
+    description: Enable mariadb support
+    active: false
+    dependencies:
+        @DatabaseLibraries-Main:Mariadb>=10.11.4
+    kernelDependencies:
+
+    name: Mit-Krb5
+    description: Enable krb5 support
+    active: false
+    dependencies:
+        @NetworkingSoftwares-Main:Mit-Krb5>=1.21.2
+    kernelDependencies:
+
+    name: Nasm
+    description: Enable nasm support
+    active: false
+    dependencies:
+        @ProgrammingTools-Main:Nasm>=2.16.1
+    kernelDependencies:
+
+    name: Qtbase
+    description: Enable qtbase support
+    active: false
+    dependencies:
+        @QtLibraries-Main:Qtbase>=5.0.0 ~ <6.0.0
+    kernelDependencies:
+
+    name: Sane
+    description: Enable sane support
+    active: false
+    dependencies:
+        @MultimediaSoftwares-Main:Sane>=1.0.32
+    kernelDependencies:
+
+    name: Telepathy-Glib
+    description: Enable telepathy-glib support
+    active: false
+    dependencies:
+        @BaseLibraries-Main:Telepathy-Glib>=0.24.2
+    kernelDependencies:
+
+    name: Valgrind
+    description: Enable valgrind support
+    active: false
+    dependencies:
+        @Utilities-Main:Valgrind>=3.21.0
+    kernelDependencies:
+
+    name: Vlc
+    description: Enable vlc support
+    active: false
+    dependencies:
+        @MultimediaSoftwares-Main:Vlc>=3.0.18
+    kernelDependencies:
+
+UNIQUEDEPENDENCIES
+UNIQUEOPTIONS
+ALLOWCODEPENDENCIES
