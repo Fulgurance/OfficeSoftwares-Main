@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://www.libreoffice.org/
 DEPENDENCIES
+        @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
         @BaseLibraries-Main:Archive-Zip>=1.68.0
         @BaseLibraries-Main:Libcdr>=0.1.8
         @Archivers-Main:Unzip>=6.0.0
