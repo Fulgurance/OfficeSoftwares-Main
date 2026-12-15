@@ -1,0 +1,16 @@
+ID
+    IcuFix
+DATE
+    2024-11-05
+TITLE
+    Fixes building Libreoffice with ICU-76 by adding two
+DESCRIPTION
+    Fixes building Libreoffice with ICU-76 by adding two
+UPSTREAMSTATUS
+    Pending
+CHECKSUM
+    058c8af6a3941aea5f03e9edc767f146f0320cbf40c235587466d33cefc30300aad5f3a280c3f0d86bd2e15cac3bae1728cb132087f3efd7839e34d88dcb44d1
+ORDER
+    20
+STRIPLEVEL
+    1

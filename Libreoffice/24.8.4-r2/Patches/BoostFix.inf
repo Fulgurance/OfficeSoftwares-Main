@@ -1,0 +1,16 @@
+ID
+    BoostFix
+DATE
+    2024-08-30
+TITLE
+    Fixes building the built-in libcmis library with the
+DESCRIPTION
+    Fixes building the built-in libcmis library with the
+UPSTREAMSTATUS
+    Accepted
+CHECKSUM
+    8f1833d2f2f82eee5b891976717352dfcb55eca16c71452befdd826b173c72e449b8f6a8b98544e8cbffd05e799cc4901fec3ffcb78f22517e8fe4d3279bb377
+ORDER
+    10
+STRIPLEVEL
+    1

@@ -1,0 +1,14 @@
+ID
+    Poppler
+TITLE
+    Poppler
+DESCRIPTION
+    Changes sdext/source/pdfimport/xpdfwrapper/pdfioutdev_gpl.cxx.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    dfaea21f5eadd4020aabe3f2c61b73d6b6d36c5bac5687ab90e1d08771728494970cb76c016157b82dcbf5234ed9b17a34240736fb2353c9f56c665b49d246d0
+ORDER
+    30
+STRIPLEVEL
+    1
