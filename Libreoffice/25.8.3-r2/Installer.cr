@@ -20,7 +20,7 @@ class Target < ISM::Software
         runFile(file:           "autogen.sh",
                 arguments:      "--prefix=/usr                                          \
                                 --sysconfdir=/etc                                       \
-                                --with-vendor=#{Ism.settings.systemName}                \
+                                --with-vendor=#{systemName}                \
                                 --with-lang=\'en-GB\'                                   \
                                 --with-help                                             \
                                 --with-myspell-dicts                                    \
@@ -77,14 +77,14 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}/#{Ism.settings.rootPath} distro-pack-install",
+        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}/#{rootPath} distro-pack-install",
                     path:       buildDirectoryPath)
 
-        fileReplaceText(path:       "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/lib/libreoffice/share/xdg/draw.desktop",
+        fileReplaceText(path:       "#{builtSoftwareDirectoryPath}#{rootPath}/usr/lib/libreoffice/share/xdg/draw.desktop",
                         text:       "Categories=Office;FlowChart;Graphics;2DGraphics;VectorGraphics;X-Red-Hat-Base;",
                         newText:    "Categories=Office;")
 
-        fileReplaceText(path:       "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/usr/lib/libreoffice/share/xdg/math.desktop",
+        fileReplaceText(path:       "#{builtSoftwareDirectoryPath}#{rootPath}/usr/lib/libreoffice/share/xdg/math.desktop",
                         text:       "Categories=Office;Education;Science;Math;X-Red-Hat-Base;",
                         newText:    "Categories=Office;")
     end
