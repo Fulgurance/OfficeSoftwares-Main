@@ -11,35 +11,35 @@ DESCRIPTION
 WEBSITE
     https://www.libreoffice.org/
 DEPENDENCIES
-        @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
-        @BaseLibraries-Main:Archive-Zip>=1.68.0
-        @BaseLibraries-Main:Libcdr>=0.1.8
-        @Archivers-Main:Unzip>=6.0.0
-        @NetworkingSoftwares-Main:Wget>=1.21.4
-        @Utilities-Main:Which>=2.21.0
-        @Archivers-Main:Zip>=3.0.0
-        @BaseLibraries-Main:Clucene-Core>=2.3.3-r.4
-        @NetworkingLibraries-Main:Curl>=8.2.1
-        @GraphicsLibraries-Main:Libepoxy>=1.5.10
-        @GraphicsLibraries-Main:Glm>=0.9.9-r.8
-        @SecurityLibraries-Main:Gpgme>=1.21.0
-        @GraphicsLibraries-Main:Graphite2>=1.3.14
-        @GraphicsLibraries-Main:Harfbuzz>=8.1.1(Graphite2)
-        @BaseLibraries-Main:Icu>=73.2.0
-        @BaseLibraries-Main:LibatomicOps>=7.8.0
-        @GraphicsLibraries-Main:Libtiff>=4.5.1
-        @NetworkingLibraries-Main:Libwebp>=1.3.1
-        @BaseLibraries-Main:Libxml2>=2.10.4
-        @SecurityLibraries-Main:Nss>=3.92.0
-        @BaseLibraries-Main:Openldap>=2.6.6
-        @GraphicsLibraries-Main:Poppler>=23.8.0
-        @DatabaseLibraries-Main:Postgresql>=15.4.0
-        @BaseLibraries-Main:Redland>=1.0.17
-        @DatabaseLibraries-Main:UnixOdbc>=2.3.12
-        @ProgrammingTools-Main:Setuptools>=75.3.0
-        @BaseLibraries-Main:Libfreehand>=0.1.2
-        @BaseLibraries-Main:Libzmf>=0.0.2
-        @BaseLibraries-Main:Libmspub>=0.1.4
+    @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
+    @BaseLibraries-Main:Archive-Zip>=1.68.0
+    @BaseLibraries-Main:Libcdr>=0.1.8
+    @Archivers-Main:Unzip>=6.0.0
+    @NetworkingSoftwares-Main:Wget>=1.21.4
+    @Utilities-Main:Which>=2.21.0
+    @Archivers-Main:Zip>=3.0.0
+    @BaseLibraries-Main:Clucene-Core>=2.3.3-r.4
+    @NetworkingLibraries-Main:Curl>=8.2.1
+    @GraphicsLibraries-Main:Libepoxy>=1.5.10
+    @GraphicsLibraries-Main:Glm>=0.9.9-r.8
+    @SecurityLibraries-Main:Gpgme>=1.21.0
+    @GraphicsLibraries-Main:Graphite2>=1.3.14
+    @GraphicsLibraries-Main:Harfbuzz>=8.1.1(Graphite2)
+    @BaseLibraries-Main:Icu>=73.2.0
+    @BaseLibraries-Main:LibatomicOps>=7.8.0
+    @GraphicsLibraries-Main:Libtiff>=4.5.1
+    @NetworkingLibraries-Main:Libwebp>=1.3.1
+    @BaseLibraries-Main:Libxml2>=2.10.4
+    @SecurityLibraries-Main:Nss>=3.92.0
+    @BaseLibraries-Main:Openldap>=2.6.6
+    @GraphicsLibraries-Main:Poppler>=23.8.0
+    @DatabaseLibraries-Main:Postgresql>=15.4.0
+    @BaseLibraries-Main:Redland>=1.0.17
+    @DatabaseLibraries-Main:UnixOdbc>=2.3.12
+    @ProgrammingTools-Main:Setuptools>=75.3.0
+    @BaseLibraries-Main:Libfreehand>=0.1.2
+    @BaseLibraries-Main:Libzmf>=0.0.2
+    @BaseLibraries-Main:Libmspub>=0.1.4
 OPTIONS
     name: Apache-Ant
     description: Enable apache-ant support
