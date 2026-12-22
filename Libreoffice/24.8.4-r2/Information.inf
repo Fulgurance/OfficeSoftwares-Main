@@ -193,3 +193,9 @@ OPTIONS
     description: Enable vlc support
     dependencies:
         @MultimediaSoftwares-Main:Vlc>=3.0.18
+ALLOWEDLOCALTOOLS
+    name: Autogen
+    type: Script
+    location: Source
+    path: autogen.sh
+    phases: Configure

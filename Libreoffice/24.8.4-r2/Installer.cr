@@ -3,21 +3,21 @@ class Target < ISM::Software
     def prepare
         super
 
-        makeLink(   target: "src/libreoffice-help-24.8.4.2/helpcontent2",
-            path:   "#{buildDirectoryPath}/helpcontent2",
+        createSymlink(   target: "src/libreoffice-help-24.8.4.2/helpcontent2",
+            path:   "#{buildPath}/helpcontent2",
             type:   :symbolicLinkByOverwrite)
-        makeLink(   target: "src/libreoffice-dictionaries-24.8.4.2/dictionaries",
-                    path:   "#{buildDirectoryPath}/dictionaries",
+        createSymlink(   target: "src/libreoffice-dictionaries-24.8.4.2/dictionaries",
+                    path:   "#{buildPath}/dictionaries",
                     type:   :symbolicLinkByOverwrite)
-        makeLink(   target: "src/libreoffice-translations-24.8.4.2/translations",
-                    path:   "#{buildDirectoryPath}/translations",
+        createSymlink(   target: "src/libreoffice-translations-24.8.4.2/translations",
+                    path:   "#{buildPath}/translations",
                     type:   :symbolicLinkByOverwrite)
     end
     
     def configure
         super
 
-        runFile(file:           "autogen.sh",
+        runLocalTool(name: "Autogen",
                 arguments:      "--prefix=/usr                                          \
                                 --sysconfdir=/etc                                       \
                                 --with-vendor=#{systemName}                \
@@ -32,7 +32,7 @@ class Target < ISM::Software
                                 --enable-release-build=yes                              \
                                 --enable-python=system                                  \
                                 --with-jdk-home=/opt/jdk                                \
-                                #{option("Cups") ? "--enable-cups" : "--disable-cups"}  \
+                                #{option(name: "Cups") ? "--enable-cups" : "--disable-cups"}  \
                                 --with-system-boost                                     \
                                 --with-system-clucene                                   \
                                 --with-system-curl                                      \
@@ -64,27 +64,27 @@ class Target < ISM::Software
                                 --with-system-libzmf                                    \
                                 --with-system-libmspub                                  \
                                 --with-system-cppunit",
-                path:           buildDirectoryPath)
+                path:           buildPath)
     end
 
     def build
         super
 
-        makeSource( arguments:  "build",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "build",
+                    path:       buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}/#{rootPath} distro-pack-install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} distro-pack-install",
+                    path:       buildPath)
 
-        fileReplaceText(path:       "#{builtSoftwareDirectoryPath}#{rootPath}/usr/lib/libreoffice/share/xdg/draw.desktop",
+        replaceFileText(path:       "#{stagedPath}/usr/lib/libreoffice/share/xdg/draw.desktop",
                         text:       "Categories=Office;FlowChart;Graphics;2DGraphics;VectorGraphics;X-Red-Hat-Base;",
                         newText:    "Categories=Office;")
 
-        fileReplaceText(path:       "#{builtSoftwareDirectoryPath}#{rootPath}/usr/lib/libreoffice/share/xdg/math.desktop",
+        replaceFileText(path:       "#{stagedPath}/usr/lib/libreoffice/share/xdg/math.desktop",
                         text:       "Categories=Office;Education;Science;Math;X-Red-Hat-Base;",
                         newText:    "Categories=Office;")
     end
@@ -92,7 +92,7 @@ class Target < ISM::Software
     def install
         super
 
-        if option("Desktop-File-Utils")
+        if option(name: "Desktop-File-Utils")
             runUpdateDesktopDatabaseCommand
         end
     end
