@@ -18,53 +18,53 @@ class Target < ISM::Software
         super
 
         runLocalTool(name: "Autogen",
-                arguments:      "--prefix=/usr                                          \
-                                --sysconfdir=/etc                                       \
-                                --with-vendor=#{systemName}                \
-                                --with-lang=\'en-GB\'                                   \
-                                --with-help                                             \
-                                --with-myspell-dicts                                    \
-                                --without-junit                                         \
-                                --without-system-dicts                                  \
-                                --disable-dconf                                         \
-                                --disable-odk                                           \
-                                --without-java                                          \
-                                --enable-release-build=yes                              \
-                                --enable-python=system                                  \
-                                --with-jdk-home=/opt/jdk                                \
-                                #{option(name: "Cups") ? "--enable-cups" : "--disable-cups"}  \
-                                --with-system-boost                                     \
-                                --with-system-clucene                                   \
-                                --with-system-curl                                      \
-                                --with-system-epoxy                                     \
-                                --with-system-expat                                     \
-                                --with-system-glm                                       \
-                                --with-system-gpgmepp                                   \
-                                --with-system-graphite                                  \
-                                --with-system-harfbuzz                                  \
-                                --with-system-icu                                       \
-                                --with-system-jpeg                                      \
-                                --with-system-lcms2                                     \
-                                --with-system-libatomic_ops                             \
-                                --with-system-libpng                                    \
-                                --with-system-libxml                                    \
-                                --with-system-nss                                       \
-                                --with-system-odbc                                      \
-                                --with-system-openldap                                  \
-                                --with-system-openssl                                   \
-                                --with-system-poppler                                   \
-                                --without-system-postgresql                             \
-                                --with-system-redland                                   \
-                                --with-system-libtiff                                   \
-                                --with-system-libwebp                                   \
-                                --with-system-zlib                                      \
-                                --with-system-libcdr                                    \
-                                --with-system-librevenge                                \
-                                --with-system-libfreehand                               \
-                                --with-system-libzmf                                    \
-                                --with-system-libmspub                                  \
-                                --with-system-cppunit",
-                path:           buildPath)
+                     arguments: "--prefix=/usr                                          \
+                                 --sysconfdir=/etc                                       \
+                                 --with-vendor=#{systemName}                \
+                                 --with-lang=\'en-GB\'                                   \
+                                 --with-help                                             \
+                                 --with-myspell-dicts                                    \
+                                 --without-junit                                         \
+                                 --without-system-dicts                                  \
+                                 --disable-dconf                                         \
+                                 --disable-odk                                           \
+                                 --without-java                                          \
+                                 --enable-release-build=yes                              \
+                                 --enable-python=system                                  \
+                                 --with-jdk-home=/opt/jdk                                \
+                                 #{option(name: "Cups") ? "--enable-cups" : "--disable-cups"}  \
+                                 --with-system-boost                                     \
+                                 --with-system-clucene                                   \
+                                 --with-system-curl                                      \
+                                 --with-system-epoxy                                     \
+                                 --with-system-expat                                     \
+                                 --with-system-glm                                       \
+                                 --with-system-gpgmepp                                   \
+                                 --with-system-graphite                                  \
+                                 --with-system-harfbuzz                                  \
+                                 --with-system-icu                                       \
+                                 --with-system-jpeg                                      \
+                                 --with-system-lcms2                                     \
+                                 --with-system-libatomic_ops                             \
+                                 --with-system-libpng                                    \
+                                 --with-system-libxml                                    \
+                                 --with-system-nss                                       \
+                                 --with-system-odbc                                      \
+                                 --with-system-openldap                                  \
+                                 --with-system-openssl                                   \
+                                 --with-system-poppler                                   \
+                                 --without-system-postgresql                             \
+                                 --with-system-redland                                   \
+                                 --with-system-libtiff                                   \
+                                 --with-system-libwebp                                   \
+                                 --with-system-zlib                                      \
+                                 --with-system-libcdr                                    \
+                                 --with-system-librevenge                                \
+                                 --with-system-libfreehand                               \
+                                 --with-system-libzmf                                    \
+                                 --with-system-libmspub                                  \
+                                 --with-system-cppunit",
+                     path: buildPath)
     end
 
     def build
