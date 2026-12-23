@@ -10,7 +10,7 @@ WEBSITE
     https://www.libreoffice.org/
 DEPENDENCIES
     @ProgrammingLanguages-Main:Python>=3.0.0 ~ <4.0.0
-    @BaseLibraries-Main:Archive-Zip>=1.68.0
+    @PerlLibraries-Main:Archive-Zip>=1.68.0
     @BaseLibraries-Main:Libcdr>=0.1.8
     @Archivers-Main:Unzip>=6.0.0
     @NetworkingSoftwares-Main:Wget>=1.21.4
@@ -102,7 +102,7 @@ OPTIONS
     name: Lxml
     description: Enable lxml support
     dependencies:
-        @BaseLibraries-Main:Lxml>=4.9.3
+        @PythonLibraries-Main:Lxml>=4.9.3
 
     name: Mesa
     description: Enable mesa support
