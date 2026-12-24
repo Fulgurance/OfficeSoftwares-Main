@@ -1,7 +1,7 @@
 NAME
     Libreoffice
 VERSION
-    25.8.3-r2
+    25.8.3.2
 ARCHITECTURES
     x86_64
 DESCRIPTION
@@ -14,7 +14,7 @@ DEPENDENCIES
     @BaseLibraries-Main:Libcdr>=0.1.8
     @Archivers-Main:Unzip>=6.0.0
     @NetworkingSoftwares-Main:Wget>=1.21.4
-    @Utilities-Main:Which>=2.21.0
+    @Utilities-Main:Which>=2.21
     @Archivers-Main:Zip>=3.0.0
     @BaseLibraries-Main:Clucene-Core>=2.3.3-r.4
     @NetworkingLibraries-Main:Curl>=8.2.1
@@ -57,7 +57,7 @@ OPTIONS
     name: Dbus-Glib
     description: Enable dbus-glib support
     dependencies:
-        @BaseLibraries-Main:Dbus-Glib>=0.112.0
+        @BaseLibraries-Main:Dbus-Glib>=0.112
 
     name: Libjpeg-Turbo
     description: Enable libjpeg-turbo support
@@ -87,7 +87,7 @@ OPTIONS
     name: Lcms2
     description: Enable lcms2 support
     dependencies:
-        @Utilities-Main:Lcms2>=2.14.0
+        @Utilities-Main:Lcms2>=2.14
 
     name: Librsvg
     description: Enable librsvg support
@@ -167,12 +167,12 @@ OPTIONS
     name: Nasm
     description: Enable nasm support
     dependencies:
-        @ProgrammingTools-Main:Nasm>=2.16.1
+        @ProgrammingTools-Main:Nasm>=2.16.01
 
     name: Qtbase
     description: Enable qtbase support
     dependencies:
-        @QtLibraries-Main:Qtbase>=5.0.0 ~ <6.0.0
+        @QtLibraries-Main:Qtbase[5]>=5.0.0
 
     name: Sane
     description: Enable sane support
