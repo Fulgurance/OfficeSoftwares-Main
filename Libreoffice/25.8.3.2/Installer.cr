@@ -13,7 +13,7 @@ class Target < ISM::Software
                     path:   "#{buildPath}/translations",
                     type:   :symbolicLinkByOverwrite)
     end
-    
+
     def configure
         super
 
@@ -73,7 +73,7 @@ class Target < ISM::Software
         runMakeCommand( arguments:  "build",
                     path:       buildPath)
     end
-    
+
     def prepareInstallation
         super
 
@@ -87,14 +87,6 @@ class Target < ISM::Software
         replaceFileText(path:       "#{stagedPath}/usr/lib/libreoffice/share/xdg/math.desktop",
                         text:       "Categories=Office;Education;Science;Math;X-Red-Hat-Base;",
                         newText:    "Categories=Office;")
-    end
-
-    def install
-        super
-
-        if option(name: "Desktop-File-Utils")
-            runUpdateDesktopDatabaseCommand
-        end
     end
 
 end
