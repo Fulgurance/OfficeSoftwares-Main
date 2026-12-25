@@ -16,10 +16,10 @@ DEPENDENCIES
     @NetworkingSoftwares-Main:Wget>=1.21.4
     @Utilities-Main:Which>=2.21
     @Archivers-Main:Zip>=3.0.0
-    @BaseLibraries-Main:Clucene-Core>=2.3.3-r.4
+    @BaseLibraries-Main:Clucene-Core>=2.3.3.4
     @NetworkingLibraries-Main:Curl>=8.2.1
     @GraphicsLibraries-Main:Libepoxy>=1.5.10
-    @GraphicsLibraries-Main:Glm>=0.9.9-r.8
+    @GraphicsLibraries-Main:Glm>=0.9.9.8
     @SecurityLibraries-Main:Gpgme>=1.21.0
     @GraphicsLibraries-Main:Graphite2>=1.3.14
     @GraphicsLibraries-Main:Harfbuzz>=8.1.1(Graphite2)
@@ -117,7 +117,7 @@ OPTIONS
     name: Bluez
     description: Enable bluez support
     dependencies:
-        @Utilities-Main:Bluez>=5.68.0
+        @NetworkingSoftwares-Main:Bluez>=5.68.0
 
     name: Dconf
     description: Enable dconf support
