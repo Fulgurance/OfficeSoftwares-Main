@@ -4,13 +4,13 @@ class Target < ISM::Software
         super
 
         createSymlink(   target: "src/libreoffice-help-24.8.4.2/helpcontent2",
-            path:   "#{buildPath}/helpcontent2",
+            path:   "#{sourcePath}/helpcontent2",
             type:   :symbolicLinkByOverwrite)
         createSymlink(   target: "src/libreoffice-dictionaries-24.8.4.2/dictionaries",
-                    path:   "#{buildPath}/dictionaries",
+                    path:   "#{sourcePath}/dictionaries",
                     type:   :symbolicLinkByOverwrite)
         createSymlink(   target: "src/libreoffice-translations-24.8.4.2/translations",
-                    path:   "#{buildPath}/translations",
+                    path:   "#{sourcePath}/translations",
                     type:   :symbolicLinkByOverwrite)
     end
 
@@ -64,21 +64,21 @@ class Target < ISM::Software
                                  --with-system-libzmf                                    \
                                  --with-system-libmspub                                  \
                                  --with-system-cppunit",
-                     path: buildPath)
+                     path: inSourceBuildPath)
     end
 
     def build
         super
 
         runMakeCommand( arguments:  "build",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
     end
 
     def prepareInstallation
         super
 
         runMakeCommand( arguments:  "DESTDIR=#{stagedPath} distro-pack-install",
-                    path:       buildPath)
+                    path:       inSourceBuildPath)
 
         replaceFileText(path:       "#{stagedPath}/usr/lib/libreoffice/share/xdg/draw.desktop",
                         text:       "Categories=Office;FlowChart;Graphics;2DGraphics;VectorGraphics;X-Red-Hat-Base;",
